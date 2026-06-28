@@ -9,7 +9,7 @@ class Enemy:
             self.frames = ["bat_1", "bat_2", "bat_3"]
         elif enemy_type == "skeleton":
             self.base_speed = 1
-            self.frames = ["skeleton_1", "skeleton_2", "skeleton_3"]
+            self.frames = ["skeleton_1", "skeleton_2", "skeleton_3", "skeleton_4"]
         self.speed = self.base_speed
         self.animation_timer = 0
         self.frame = 0

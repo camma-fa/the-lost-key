@@ -9,7 +9,7 @@ Il gioco include un menu iniziale interattivo, effetti sonori e musica di sottof
 
 ## Installazione
 
-Clonare il repository e, possibilmente dopo aver predisposto un [virtual environment](https://pytutorial-it.readthedocs.io/it/python3.10/venv.html), installare le dipendenze
+Clonare il repository e, preferibilmente dopo aver predisposto un [virtual environment](https://pytutorial-it.readthedocs.io/it/python3.10/venv.html), installare le dipendenze
 
 ```bash
 git clone https://github.com/camma-fa/the-lost-key.git

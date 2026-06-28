@@ -6,7 +6,7 @@ class Enemy:
         self.right_limit = right_limit
         if enemy_type == "bat":
             self.base_speed = 2
-            self.frames = ["bat_1", "bat_2", "bat_3"]
+            self.frames = ["bat_1", "bat_2", "bat_3", "bat_4"]
         elif enemy_type == "skeleton":
             self.base_speed = 1
             self.frames = ["skeleton_1", "skeleton_2", "skeleton_3", "skeleton_4"]
